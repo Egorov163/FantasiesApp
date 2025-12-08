@@ -34,6 +34,11 @@ namespace BL.Service
             _usersRepository.Remove(id);
         }
 
+        public void RemoveUser(UserDbModel user)
+        {
+            _usersRepository.Remove(user);
+        }
+
         /// <summary>
         /// Определяет, существует ли пользователь с указанным именем в репозитории..
         /// </summary>

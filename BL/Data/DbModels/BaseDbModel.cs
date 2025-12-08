@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace BL.Data.DbModels
+﻿namespace BL.Data.DbModels
 {
     public abstract class BaseDbModel
     {

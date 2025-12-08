@@ -1,4 +1,5 @@
-﻿using BL.Data;
+﻿using BL.Contexts;
+using BL.Data;
 using BL.Data.Repositories;
 using BL.Service;
 using ConsoleApp.Controls;
@@ -9,6 +10,7 @@ namespace ConsoleApp
     {
         // Контексты
         private readonly AppDbContext _appDbContext;
+        private readonly UserContext _userContext;
 
         // Репозитории.
         private readonly UsersRepository _usersRepository;
@@ -23,6 +25,7 @@ namespace ConsoleApp
         {
             // Контексты
             _appDbContext = new AppDbContext();
+            _userContext = new UserContext();
 
             // Репозитории.
             _usersRepository = new UsersRepository(_appDbContext);
